@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Atelier",
+  "description": "Commercial-grade online photo studio and album design suite combining one-click auto-album templates with non-destructive photo editing, 3D flipbook previews, and print-ready 300 DPI export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
